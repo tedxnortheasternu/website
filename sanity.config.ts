@@ -19,7 +19,9 @@ import event from '@/sanity/schemas/documents/event'
 import eventCategory from '@/sanity/schemas/documents/eventCategory'
 import member from '@/sanity/schemas/documents/member'
 import page from '@/sanity/schemas/documents/page'
+import performer from '@/sanity/schemas/documents/performer'
 import position from '@/sanity/schemas/documents/position'
+import speaker from '@/sanity/schemas/documents/speaker'
 import sponsor from '@/sanity/schemas/documents/sponsor'
 import team from '@/sanity/schemas/documents/team'
 import duration from '@/sanity/schemas/objects/duration'
@@ -61,6 +63,7 @@ export default defineConfig({
       home,
       settings,
 
+
       // Documents
       article,
       page,
@@ -72,6 +75,8 @@ export default defineConfig({
       team,
       sponsor,
       campus,
+      speaker,
+      performer,
 
       // Objects
       duration,
